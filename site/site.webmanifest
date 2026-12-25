@@ -1,0 +1,21 @@
+{
+  "name": "kusilk",
+  "short_name": "kusilk",
+  "description": "kusilk 的项目入口",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9fbe9",
+  "theme_color": "#5e7d17",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
